@@ -1,6 +1,6 @@
 # Travel Buddy
 
-A Flutter mobile application that brings hotel booking, tour creation and joining, and location-based search into a single travel platform. Built as a final year academic project for the BS Software Engineering programme at PMAS-Arid Agriculture University (Sahiwal Campus).
+A Flutter mobile application that brings hotel booking, tour creation and joining, and location-based search into a single travel platform. Built as a final year academic project for the BS Computer Science programme at Barani Institute of Sciences (Sahiwal).
 
 ## Features
 - **Hotel Booking** — explore accommodation options and book through the app
@@ -23,4 +23,4 @@ A Flutter mobile application that brings hotel booking, tour creation and joinin
 [App ke screenshots yahan aayenge]
 
 ---
-*Academic project — completed as part of BS Software Engineering, 2026.*
+*Academic project — completed as part of BS Computer Science, 2026.*
